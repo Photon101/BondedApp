@@ -562,10 +562,10 @@ export function FriendsModern({ onNavigateToProfile }: FriendsModernProps = {}) 
                 </button>
               </div>
               <div className="space-y-3">
-                {[
-                  { name: 'Alex Turner', reason: 'Also in Computer Science', tags: ['🎮 Gaming', '💻 Coding'], emoji: '🎨' },
-                  { name: 'Sofia Martinez', reason: '3 mutual friends', tags: ['🎵 Music', '📚 Reading'], emoji: '🎭' },
-                  { name: 'Ryan Lee', reason: 'Same graduation year', tags: ['⚽ Sports', '🎬 Movies'], emoji: '⚡' },
+                  {[
+                  { id: 'suggestion-alex-turner', name: 'Alex Turner', reason: 'Also in Computer Science', tags: ['🎮 Gaming', '💻 Coding'], emoji: '🎨' },
+                  { id: 'suggestion-sofia-martinez', name: 'Sofia Martinez', reason: '3 mutual friends', tags: ['🎵 Music', '📚 Reading'], emoji: '🎭' },
+                  { id: 'suggestion-ryan-lee', name: 'Ryan Lee', reason: 'Same graduation year', tags: ['⚽ Sports', '🎬 Movies'], emoji: '⚡' },
                 ].map((suggestion, i) => (
                   <div 
                     key={i}
